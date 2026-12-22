@@ -7,13 +7,17 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-  "dev": "nodemon --exec tsx server.ts"
-},
+    "dev": "nodemon --exec tsx server.ts"
+  },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "ts-node": "^10.9.2",
     "tsx": "^4.23.16",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
     "nodemon": "^3.1.14"
